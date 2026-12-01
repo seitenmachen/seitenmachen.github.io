@@ -623,7 +623,7 @@
   </main>
 
   <footer class="wrap">
-    <div>© 2026 SeitenMachen</div>
+    <div>© <span id="current-year"></span> SeitenMachen</div>
     <div class="footer-links">
       <a href="https://seitenmachen.de/">seitenmachen.de</a>
       <a href="https://seitenmachen.de/impressum-datenschutz/">Impressum & Datenschutz</a>
@@ -652,6 +652,8 @@
 
       items.forEach(item => observer.observe(item));
     })();
+
+	document.getElementById('current-year').textContent = new Date().getFullYear();
   </script>
 
 </body>
